@@ -49,9 +49,9 @@ A beautiful, nature-themed weather application powered by AI insights and real-t
 - Always fresh data
 - Manual refresh option
 
-## 🚀 Live Demo
+## 🚀 Live 
 
-**Visit:** [https://your-username.github.io/parthnexiq/]([https://your-username.github.io/parthnexiq/](https://inarendra15.github.io/parthnexiq/))
+**Visit:** "https://inarendra15.github.io/parthnexiq/"
 
 ## 📸 Screenshots
 
